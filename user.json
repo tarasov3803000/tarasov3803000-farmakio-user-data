@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-11-30T08:16:25.801332Z",
+  "exported_at": "2026-12-01T10:15:27.169716Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -1993,6 +1993,26 @@
     {
       "uid": "lantus",
       "added_at": 1795688858
+    },
+    {
+      "uid": "tamiflu",
+      "added_at": 1796027523
+    },
+    {
+      "uid": "septobore",
+      "added_at": 1796031570
+    },
+    {
+      "uid": "movatek",
+      "added_at": 1796033385
+    },
+    {
+      "uid": "flusonide",
+      "added_at": 1796037635
+    },
+    {
+      "uid": "respito",
+      "added_at": 1796037669
     }
   ],
   "expiries": [

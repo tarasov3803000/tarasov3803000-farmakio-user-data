@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-01T10:15:27.169716Z",
+  "exported_at": "2026-12-02T14:35:32.479204Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -2013,6 +2013,18 @@
     {
       "uid": "respito",
       "added_at": 1796037669
+    },
+    {
+      "uid": "forket",
+      "added_at": 1796126833
+    },
+    {
+      "uid": "sutriptan",
+      "added_at": 1796126856
+    },
+    {
+      "uid": "glukoformin",
+      "added_at": 1796201876
     }
   ],
   "expiries": [

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-10T08:15:36.052459Z",
+  "exported_at": "2026-12-14T09:53:44.335103Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -2050,6 +2050,22 @@
     {
       "uid": "nordimet",
       "added_at": 1796817292
+    },
+    {
+      "uid": "mikomiken",
+      "added_at": 1796899545
+    },
+    {
+      "uid": "azapin",
+      "added_at": 1796978468
+    },
+    {
+      "uid": "esonide",
+      "added_at": 1796978553
+    },
+    {
+      "uid": "m-m-rvakspro",
+      "added_at": 1796984569
     }
   ],
   "expiries": [

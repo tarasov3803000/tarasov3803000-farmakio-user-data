@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-15T10:34:36.002023Z",
+  "exported_at": "2026-12-17T07:51:26.162722Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -2088,6 +2088,22 @@
     {
       "uid": "emetostop",
       "added_at": 1797327174
+    },
+    {
+      "uid": "torvahol",
+      "added_at": 1797330884
+    },
+    {
+      "uid": "desvenlafaksine-adelko",
+      "added_at": 1797408542
+    },
+    {
+      "uid": "ganfort",
+      "added_at": 1797411021
+    },
+    {
+      "uid": "adelkort",
+      "added_at": 1797418198
     }
   ],
   "expiries": [

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-17T07:51:26.162722Z",
+  "exported_at": "2026-12-18T08:50:13.627621Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -2104,6 +2104,22 @@
     {
       "uid": "adelkort",
       "added_at": 1797418198
+    },
+    {
+      "uid": "inderal",
+      "added_at": 1797495929
+    },
+    {
+      "uid": "seroluks",
+      "added_at": 1797496244
+    },
+    {
+      "uid": "glitakt",
+      "added_at": 1797498114
+    },
+    {
+      "uid": "karvea",
+      "added_at": 1797498127
     }
   ],
   "expiries": [

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-21T08:22:14.753658Z",
+  "exported_at": "2026-12-24T09:09:03.647117Z",
   "app": "v1.12.0 (28)",
   "my_drugs": [
     {
@@ -2136,6 +2136,22 @@
     {
       "uid": "presidin-benet",
       "added_at": 1797591605
+    },
+    {
+      "uid": "kardura",
+      "added_at": 1797842174
+    },
+    {
+      "uid": "logimaks",
+      "added_at": 1797845807
+    },
+    {
+      "uid": "itrazol",
+      "added_at": 1797929107
+    },
+    {
+      "uid": "kombi",
+      "added_at": 1797937042
     }
   ],
   "expiries": [
